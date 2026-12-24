@@ -1,10 +1,9 @@
-# AI Projects: Agentic and Generative AI
+# Agentic AI Projects
 
 | Project | Stack |
 |---|---|
 | [SQL Analyst Assistant](sql-analyst-agent/) | LangGraph, tool calling, SQLite, Streamlit |
 | [Data Quality and Reporting Workflow](data-quality-agents/) | CrewAI, Pandas, ChromaDB |
-| [Business Insights and Narrative Reporting](business-insights-app/) | Pandas, Streamlit, Generative AI |
 
 ## Setup
 Python 3.13.
