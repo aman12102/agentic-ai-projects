@@ -7,3 +7,4 @@ streamlit==1.69.0
 pandas==3.1.2
 sqlglot==30.41.0
 pytest==9.2.0
+openai==2.54.0
