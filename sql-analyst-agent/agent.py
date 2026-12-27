@@ -2,13 +2,12 @@
 import os
 from typing import TypedDict
 
+from database import run_query, schema_text, validate_sql
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_core.tools import tool
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import interrupt
-
-from database import run_query, schema_text, validate_sql
 
 MAX_ATTEMPTS = 3
 

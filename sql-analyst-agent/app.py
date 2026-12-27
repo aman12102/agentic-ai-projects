@@ -4,10 +4,9 @@ import uuid
 
 import pandas as pd
 import streamlit as st
-from langgraph.types import Command
-
 from agent import build_agent
 from database import build_demo_db
+from langgraph.types import Command
 
 st.title("Agentic SQL Analyst Assistant")
 if not (os.getenv("LLM_API_KEY") and os.getenv("LLM_MODEL")):

@@ -1,10 +1,9 @@
-import pytest
-from crewai import BaseLLM
-
 import analysis
 import crew
 import knowledge
+import pytest
 import report
+from crewai import BaseLLM
 from make_data import make_data
 
 

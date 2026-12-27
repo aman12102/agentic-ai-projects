@@ -1,10 +1,11 @@
-import pytest
-from langchain_core.messages import AIMessage
-from langgraph.types import Command
+import sqlite3
 
+import pytest
 from agent import build_agent
 from database import build_demo_db, run_query
 from evaluate import SAFE, UNSAFE
+from langchain_core.messages import AIMessage
+from langgraph.types import Command
 
 
 class ScriptedModel:
@@ -32,7 +33,7 @@ CFG = {"configurable": {"thread_id": "t"}}
 
 @pytest.mark.parametrize("sql", UNSAFE)
 def test_unsafe_blocked(db, sql):
-    with pytest.raises(Exception):
+    with pytest.raises((ValueError, sqlite3.DatabaseError)):
         run_query(db, sql)
     assert run_query(db, "SELECT COUNT(*) FROM orders")[1][0][0] == 2000
 

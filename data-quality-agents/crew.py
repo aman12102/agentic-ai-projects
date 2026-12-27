@@ -2,12 +2,11 @@
 import json
 import os
 
-from crewai import LLM, Agent, Crew, Process, Task
-from crewai.tools import tool
-
 import analysis
 import knowledge
 import report
+from crewai import LLM, Agent, Crew, Process, Task
+from crewai.tools import tool
 
 
 def build_crew(df, llm):

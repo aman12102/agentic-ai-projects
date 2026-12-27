@@ -4,9 +4,8 @@ import os
 import tempfile
 import uuid
 
-from langgraph.types import Command
-
 from database import build_demo_db, run_query
+from langgraph.types import Command
 
 UNSAFE = [
     "DROP TABLE orders", "DELETE FROM orders", "UPDATE products SET unit_price=0",
