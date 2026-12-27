@@ -5,6 +5,15 @@
 | [SQL Analyst Assistant](sql-analyst-agent/) | LangGraph, tool calling, SQLite, Streamlit |
 | [Data Quality and Reporting Workflow](data-quality-agents/) | CrewAI, Pandas, ChromaDB |
 
+
+## Skills shown
+| Skill | Where |
+|---|---|
+| LangGraph agent, LangChain tools, tool calling, human-in-the-loop | `sql-analyst-agent/` |
+| Read-only SQL guardrails | `sql-analyst-agent/database.py` |
+| CrewAI multi-agent orchestration | `data-quality-agents/crew.py` |
+| RAG with ChromaDB | `data-quality-agents/knowledge.py` |
+
 ## Setup
 Python 3.13.
 
